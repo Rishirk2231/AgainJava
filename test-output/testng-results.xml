@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-09T16:38:28 IST" name="Default suite" finished-at="2025-09-09T16:38:34 IST" duration-ms="6117">
+    <groups>
+    </groups>
+    <test started-at="2025-09-09T16:38:28 IST" name="Default test" finished-at="2025-09-09T16:38:34 IST" duration-ms="6117">
+      <class name="Automation.ExtentReportScreenshot">
+        <test-method is-config="true" signature="launch()[pri:0, instance:Automation.ExtentReportScreenshot@1e66f1f5]" started-at="2025-09-09T16:38:28 IST" name="launch" finished-at="2025-09-09T16:38:33 IST" duration-ms="5339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="check()[pri:0, instance:Automation.ExtentReportScreenshot@1e66f1f5]" started-at="2025-09-09T16:38:33 IST" name="check" finished-at="2025-09-09T16:38:33 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check -->
+        <test-method signature="getlink()[pri:0, instance:Automation.ExtentReportScreenshot@1e66f1f5]" started-at="2025-09-09T16:38:33 IST" name="getlink" finished-at="2025-09-09T16:38:34 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getlink -->
+        <test-method is-config="true" signature="tear()[pri:0, instance:Automation.ExtentReportScreenshot@1e66f1f5]" started-at="2025-09-09T16:38:34 IST" name="tear" finished-at="2025-09-09T16:38:34 IST" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tear -->
+      </class> <!-- Automation.ExtentReportScreenshot -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

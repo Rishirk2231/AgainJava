@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+	  <parameter name="url1" value="https://staging-ddpoints.mydd.app/supplier_v5/index.php?page=index"></parameter>
+	  <parameter name="user" value="dhivyan@mydd.app"></parameter>
+	  <parameter name="pass" value="DDUser123"></parameter>
+    <classes>
+      <class name="Automation.demoScripts7"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+  <test thread-count="5" parallel="tests" name="chromeTest">
+	  <parameter name="browsernames" value="chrome"></parameter>
+    <classes>
+      <class name="Automation.crossbrowser"/>
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" parallel="tests" name="EdgeTest">
+	  <parameter name="browsernames" value="edge"></parameter>
+    <classes>
+      <class name="Automation.crossbrowser"/>
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" parallel="tests" name="FirefoxTest">
+	  <parameter name="browsernames" value="firefox"></parameter>
+    <classes>
+      <class name="Automation.crossbrowser"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
